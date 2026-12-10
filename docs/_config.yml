@@ -1,0 +1,13 @@
+title: CardGen — руководство пользователя
+description: Руководство по подготовке конспектов и работе с карточками CardGen
+
+# В docs/ уже лежат материалы для управления проектом. Не включаем их
+# в публичный сайт документации.
+exclude:
+  - budget
+  - hld.png
+  - hld.puml
+  - lab5-github-setup.md
+
+markdown: kramdown
+strict_front_matter: true
